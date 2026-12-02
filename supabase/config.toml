@@ -1,0 +1,5 @@
+project_id = "qhse-portfolio"
+
+[auth.hook.custom_access_token]
+enabled = true
+uri = "pg-functions://postgres/public/admin_session_auth_time_hook"
